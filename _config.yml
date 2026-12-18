@@ -11,7 +11,7 @@ locale                   : "en-UK"
 title                    : "Tibor Szendrei"
 title_separator          : "-"
 name                     : &name "Tibor Szendrei"
-description              : &description "Senior Economist at NIESR"
+description              : &description "Early Career Levelrhulme Fellow at University of Glasgow"
 url                      : https://econometibi.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "econometibi/econometibi.github.io"
@@ -22,13 +22,13 @@ repository               : "econometibi/econometibi.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Senior Economist"
+  name             : "Leverhulme Early Career Fellow"
   pronouns         : # example: "she/her"  
-  bio              : "National Institute of Economic and Social Research"
-  location         : "London, UK"
+  bio              : "University of Glasgow"
+  location         : "Glasgow, UK"
   employer         : "Heriot-Watt University"
   uri              : # URL
-  email            : "t.szendrei@niesr.ac.uk" 
+  email            : "tibor.szendrei@glasgow.ac.uk" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
