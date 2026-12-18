@@ -22,11 +22,11 @@ repository               : "econometibi/econometibi.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Leverhulme Early Career Fellow"
+  name             : "Tibor Szendrei"
   pronouns         : # example: "she/her"  
-  bio              : "University of Glasgow"
+  bio              : "Leverhulme Early Career Fellow"
   location         : "Glasgow, UK"
-  employer         : "Heriot-Watt University"
+  employer         : "University of Glasgow"
   uri              : # URL
   email            : "tibor.szendrei@glasgow.ac.uk" 
 
